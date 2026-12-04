@@ -1,0 +1,2 @@
+# a seat to study 
+A Seat to Study is a smart library services application designed to help students find available seats in the library easily and save time. The app provides information about real-time seat availability, helping students know whether seats are occupied or vacant before visiting the library. It aims to reduce the problem of searching for seats, unnecessary waiting, and overcrowding. The main objective of this project is to make library services more convenient, organized, and student-friendly by improving the overall study experience.
